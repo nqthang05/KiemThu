@@ -1,4 +1,4 @@
-# Đặc tả Kịch bản Kiểm thử (Test Cases) – Điều khiển động (Dynamic Controls)
+# WEEK 7: Đặc tả Kịch bản Kiểm thử (Test Cases) – Điều khiển động (Dynamic Controls)
 
 - **Hệ thống kiểm thử (AUT):** [The Internet Herokuapp](https://the-internet.herokuapp.com)
 - **Màn hình / Endpoint:** `/dynamic_controls`

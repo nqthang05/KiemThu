@@ -1,4 +1,4 @@
-# Đặc tả Kịch bản Kiểm thử (Test Cases) – Danh sách chọn & Ô đánh dấu
+# WEEK 6: Đặc tả Kịch bản Kiểm thử (Test Cases) – Danh sách chọn & Ô đánh dấu
 
 - **Hệ thống kiểm thử (AUT):** [The Internet Herokuapp](https://the-internet.herokuapp.com)
 - **Màn hình / Endpoint:** `/dropdown`, `/checkboxes`

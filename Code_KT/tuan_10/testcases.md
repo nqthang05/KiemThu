@@ -1,4 +1,4 @@
-# Đặc tả Kịch bản Kiểm thử (Test Cases) – Shadow DOM (`/shadowdom`)
+# WEEK 10:  Đặc tả Kịch bản Kiểm thử (Test Cases) – Shadow DOM (`/shadowdom`)
 
 - **Tuần / Nhóm thực hiện:** Tuần 10 – Team W2 (`kttd-C06-N08`)
 - **Hệ thống kiểm thử (AUT):** [The Internet Herokuapp](https://the-internet.herokuapp.com)

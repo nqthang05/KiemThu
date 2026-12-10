@@ -1,4 +1,4 @@
-# Đặc tả Kịch bản Kiểm thử (Test Cases) – Xác thực Basic & Digest
+# WEEK 9: Đặc tả Kịch bản Kiểm thử (Test Cases) – Xác thực Basic & Digest
 
 - **Hệ thống kiểm thử (AUT):** [The Internet Herokuapp](https://the-internet.herokuapp.com)
 - **Màn hình / Endpoint:** `/basic_auth`, `/digest_auth`
